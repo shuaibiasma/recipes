@@ -4,4 +4,5 @@
 * avocado
 * lime
 * salt 
+* put one avocado into a bowl.
 ## Instructions
